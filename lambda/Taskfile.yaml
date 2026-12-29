@@ -7,7 +7,7 @@ tasks:
   build:
     desc: Build for lambda
     cmds:
-      - go build -ldflags="-s -w" -o {{ .OUTPUT_DIR }}/bootstrap ./
+      - go build -ldflags="-w" -o {{ .OUTPUT_DIR }}/bootstrap ./
     env:
       GOOS: linux
       GOARCH: arm64
