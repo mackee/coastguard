@@ -1,0 +1,21 @@
+name: Update aqua packages
+
+on:
+  schedule:
+    - cron: '17 0 1 * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: aqua-update
+
+jobs:
+  update:
+    if: github.repository == 'mackee/coastguard'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: mackee/workflows/aqua-update@v0.1.0

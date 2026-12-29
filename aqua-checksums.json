@@ -1,0 +1,99 @@
+{
+  "checksums": [
+    {
+      "id": "github_release/github.com/anchore/syft/v1.58.0/syft_1.58.0_darwin_arm64.tar.gz",
+      "checksum": "24818BE31C9473AD791E80802412E0942DA8A2747FACB53432B0C3053A699053",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/anchore/syft/v1.58.0/syft_1.58.0_linux_amd64.tar.gz",
+      "checksum": "8BF6B1B9F1CD0B9EACA595F8F4B45F5D2815850A5B0F78D31FAC0023772D24E8",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/fujiwara/cfft/v0.8.2/cfft_0.8.2_darwin_arm64.tar.gz",
+      "checksum": "1E144945588C2905E42AE5D046F2B0E7A3A8256EE5E0287B9F3FD6A3042E04FF",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/fujiwara/cfft/v0.8.2/cfft_0.8.2_linux_amd64.tar.gz",
+      "checksum": "FD38DFEEB8500CAA3A9B5D6D15586BA998C91FACEC840C78F3C5B8AD79C66633",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/fujiwara/lambroll/v1.4.2/lambroll_v1.4.2_darwin_arm64.tar.gz",
+      "checksum": "2D11E4FBB8C81D76DA2F518D1520A7A104FA466C6D5D42C621BBCBE7C255ACAA",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/fujiwara/lambroll/v1.4.2/lambroll_v1.4.2_linux_amd64.tar.gz",
+      "checksum": "61FAA56E6EDAA7FFCBEDD8F54B86F60A4F2CCDE0F9DACC3DCC94FFE5F37A7C72",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.49.1/task_darwin_arm64.tar.gz",
+      "checksum": "0F556B66DF69D53B790C7FD26BFAB73543B4A5CE1767DF6B2E8499619E2A205B",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.49.1/task_linux_amd64.tar.gz",
+      "checksum": "4E7D24F1BF38218AEC8F244EB7BA671F898830F9F87B3C9B30FF1C09E3135576",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.14.3/goreleaser_Darwin_all.tar.gz",
+      "checksum": "3507798489E107A78AFF36B169DE48148A335AC26EB3161608D905F3F3A957BD",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.14.3/goreleaser_Linux_x86_64.tar.gz",
+      "checksum": "DC7FAEEEB6DA8BDFDA788626263A4AE725892A8C7504B975C3234127D4A44579",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/jqlang/jq/jq-1.8.1/jq-linux-amd64",
+      "checksum": "020468DE7539CE70EF1BCEAF7CDE2E8C4F2CA6C3AFB84642AABC5C97D9FC2A0D",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/jqlang/jq/jq-1.8.1/jq-macos-arm64",
+      "checksum": "A9FE3EA2F86DFC72F6728417521EC9067B343277152B114F4E98D8CB0E263603",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/golang.org/dl/go1.26.12.darwin-arm64.tar.gz",
+      "checksum": "8B4AD658D0E26C675A8EA1577DD19720E0ABAA71D1B74745FB780E271889674D",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/golang.org/dl/go1.26.12.linux-amd64.tar.gz",
+      "checksum": "625E6B3F7170876645A980A9C5813C1BBA8B3182BA2D06F002B8DCBB599B9F1F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/releases.hashicorp.com/terraform-ls/0.38.5/terraform-ls_0.38.5_darwin_arm64.zip",
+      "checksum": "130A43F679E159A7675C7C77F350B3CEDE0EE62A95F9D7FAEF9A451F8671AEDF",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/releases.hashicorp.com/terraform-ls/0.38.5/terraform-ls_0.38.5_linux_amd64.zip",
+      "checksum": "94E85B54353FD036E82C039DC7F8D256DC0FD507E667D9B33574A4AB22C06B1A",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/releases.hashicorp.com/terraform/1.14.6/terraform_1.14.6_darwin_arm64.zip",
+      "checksum": "5D91A8D6877E792DE00BE8DB2324A2561EDEB312EC2FF141B877131B82622C76",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/releases.hashicorp.com/terraform/1.14.6/terraform_1.14.6_linux_amd64.zip",
+      "checksum": "364C6EE08B0CB8FCBB28A115AACB2AA48E88ABC56C149170BD65C2F75D98EA8D",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.481.0/registry.yaml",
+      "checksum": "CCF044AB4449B5DA99D075098711879C23FC712C74263357AD25D25CF80A11EF71D2BA9559F8783B182E7F217E351201555032588F04E8F35309E20B677695EF",
+      "algorithm": "sha512"
+    }
+  ]
+}
