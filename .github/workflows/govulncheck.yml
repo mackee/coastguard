@@ -15,7 +15,7 @@ jobs:
       contents: read
       issues: write
     steps:
-      - uses: mackee/workflows/govulncheck@v0.1.0
+      - uses: mackee/workflows/govulncheck@v0.1.1
         with:
           directories: lambda
           release-asset: coastguard_linux_arm64.zip
