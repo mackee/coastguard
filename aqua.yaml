@@ -11,7 +11,7 @@ registries:
   ref: v4.481.0 # renovate: depName=aquaproj/aqua-registry
 packages:
 - name: go-task/task@v3.49.1
-- name: golang/go@go1.26.1
+- name: golang/go@go1.26.12
 - name: fujiwara/cfft@v0.8.2
 - name: fujiwara/lambroll@v1.4.2
 - name: hashicorp/terraform@v1.14.6
