@@ -3,18 +3,18 @@ module github.com/mackee/coastguard/lambda
 go 1.26.0
 
 require (
-	github.com/alecthomas/kong v1.14.0
-	github.com/coreos/go-oidc/v3 v3.17.0
-	github.com/fujiwara/ridge v0.13.1
+	github.com/alecthomas/kong v1.17.0
+	github.com/coreos/go-oidc/v3 v3.22.0
+	github.com/fujiwara/ridge v0.14.0
 	github.com/gorilla/sessions v1.4.0
 	github.com/handlename/ssmwrap/v2 v2.2.5
-	github.com/mackee/tanukirpc v0.11.0
-	golang.org/x/oauth2 v0.36.0
+	github.com/mackee/tanukirpc v0.12.0
+	golang.org/x/oauth2 v0.38.0
 )
 
 require (
 	github.com/ajg/form v1.7.1 // indirect
-	github.com/aws/aws-lambda-go v1.53.0 // indirect
+	github.com/aws/aws-lambda-go v1.55.1 // indirect
 	github.com/aws/aws-sdk-go-v2 v1.41.4 // indirect
 	github.com/aws/aws-sdk-go-v2/config v1.32.12 // indirect
 	github.com/aws/aws-sdk-go-v2/credentials v1.19.12 // indirect
@@ -43,9 +43,9 @@ require (
 	github.com/leodido/go-urn v1.4.0 // indirect
 	github.com/lmittmann/tint v1.1.3 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
-	github.com/pires/go-proxyproto v0.11.0 // indirect
+	github.com/pires/go-proxyproto v0.15.0 // indirect
 	github.com/samber/lo v1.53.0 // indirect
 	golang.org/x/crypto v0.49.0 // indirect
 	golang.org/x/sys v0.42.0 // indirect
-	golang.org/x/text v0.35.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 )
