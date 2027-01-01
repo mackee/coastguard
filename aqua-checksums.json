@@ -21,79 +21,79 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/fujiwara/lambroll/v1.4.2/lambroll_v1.4.2_darwin_arm64.tar.gz",
-      "checksum": "2D11E4FBB8C81D76DA2F518D1520A7A104FA466C6D5D42C621BBCBE7C255ACAA",
+      "id": "github_release/github.com/fujiwara/lambroll/v1.6.1/lambroll_v1.6.1_darwin_arm64.tar.gz",
+      "checksum": "756C5870B8738DEF7B35FD007C6F3AC1269F5BBE6F934F1D74A297F55946EB73",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/fujiwara/lambroll/v1.4.2/lambroll_v1.4.2_linux_amd64.tar.gz",
-      "checksum": "61FAA56E6EDAA7FFCBEDD8F54B86F60A4F2CCDE0F9DACC3DCC94FFE5F37A7C72",
+      "id": "github_release/github.com/fujiwara/lambroll/v1.6.1/lambroll_v1.6.1_linux_amd64.tar.gz",
+      "checksum": "BF3761C879026D161E350C2E9196E8CBB557E2D2CF8EF7BE7575E10F54116C41",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/go-task/task/v3.49.1/task_darwin_arm64.tar.gz",
-      "checksum": "0F556B66DF69D53B790C7FD26BFAB73543B4A5CE1767DF6B2E8499619E2A205B",
+      "id": "github_release/github.com/go-task/task/v3.55.0/task_darwin_arm64.tar.gz",
+      "checksum": "D6629CDFDA5A490E4290E8CBA9641C12FE50C7A821689462FC76A1B83ADE4C82",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/go-task/task/v3.49.1/task_linux_amd64.tar.gz",
-      "checksum": "4E7D24F1BF38218AEC8F244EB7BA671F898830F9F87B3C9B30FF1C09E3135576",
+      "id": "github_release/github.com/go-task/task/v3.55.0/task_linux_amd64.tar.gz",
+      "checksum": "82ED42072D958476EE5DA1619366BCC6BFF06CC567EB1403E83BE3B03A21DD03",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.14.3/goreleaser_Darwin_all.tar.gz",
-      "checksum": "3507798489E107A78AFF36B169DE48148A335AC26EB3161608D905F3F3A957BD",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.7/goreleaser_Darwin_all.tar.gz",
+      "checksum": "D7CC3BF388F7E9CD5646FB5B24B3F16C88A830F59801195A9BAD3A667EBF93CE",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.14.3/goreleaser_Linux_x86_64.tar.gz",
-      "checksum": "DC7FAEEEB6DA8BDFDA788626263A4AE725892A8C7504B975C3234127D4A44579",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.7/goreleaser_Linux_x86_64.tar.gz",
+      "checksum": "64E922D54505A8AC65E01B8D494833092C28310C49F4601A41A9D5BC7CDA8553",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jqlang/jq/jq-1.8.1/jq-linux-amd64",
-      "checksum": "020468DE7539CE70EF1BCEAF7CDE2E8C4F2CA6C3AFB84642AABC5C97D9FC2A0D",
+      "id": "github_release/github.com/jqlang/jq/jq-1.8.2/jq-linux-amd64",
+      "checksum": "B1C22172DD303F3BE49E935AA56AA48A8B7A46E0BC838B4997D3BB451495870F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/jqlang/jq/jq-1.8.1/jq-macos-arm64",
-      "checksum": "A9FE3EA2F86DFC72F6728417521EC9067B343277152B114F4E98D8CB0E263603",
+      "id": "github_release/github.com/jqlang/jq/jq-1.8.2/jq-macos-arm64",
+      "checksum": "2D75340BA57A4B4B4C8708A21C2DC8E958A48AAA8BBA13B27F77F6E4C0ECA07E",
       "algorithm": "sha256"
     },
     {
-      "id": "http/golang.org/dl/go1.26.12.darwin-arm64.tar.gz",
-      "checksum": "8B4AD658D0E26C675A8EA1577DD19720E0ABAA71D1B74745FB780E271889674D",
+      "id": "http/golang.org/dl/go1.27.5.darwin-arm64.tar.gz",
+      "checksum": "FC3E42AD253316CA380B8C79650E5949A2070035240BCBA14020400EEF19D2B0",
       "algorithm": "sha256"
     },
     {
-      "id": "http/golang.org/dl/go1.26.12.linux-amd64.tar.gz",
-      "checksum": "625E6B3F7170876645A980A9C5813C1BBA8B3182BA2D06F002B8DCBB599B9F1F",
+      "id": "http/golang.org/dl/go1.27.5.linux-amd64.tar.gz",
+      "checksum": "174B28EAEDAB04EF98BF14EE72D24122D14F66FCDE618C76028B61D9F88FFF91",
       "algorithm": "sha256"
     },
     {
-      "id": "http/releases.hashicorp.com/terraform-ls/0.38.5/terraform-ls_0.38.5_darwin_arm64.zip",
-      "checksum": "130A43F679E159A7675C7C77F350B3CEDE0EE62A95F9D7FAEF9A451F8671AEDF",
+      "id": "http/releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_darwin_arm64.zip",
+      "checksum": "07748AA989FC3B9F6E4538FF83BC2E607EBC20C7587CE6556AE555D631E70B1B",
       "algorithm": "sha256"
     },
     {
-      "id": "http/releases.hashicorp.com/terraform-ls/0.38.5/terraform-ls_0.38.5_linux_amd64.zip",
-      "checksum": "94E85B54353FD036E82C039DC7F8D256DC0FD507E667D9B33574A4AB22C06B1A",
+      "id": "http/releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_linux_amd64.zip",
+      "checksum": "FE2A158E4A1A8EC8047DAE9E06C439B468412AA579929BA28B2E1258CEDEF9C0",
       "algorithm": "sha256"
     },
     {
-      "id": "http/releases.hashicorp.com/terraform/1.14.6/terraform_1.14.6_darwin_arm64.zip",
-      "checksum": "5D91A8D6877E792DE00BE8DB2324A2561EDEB312EC2FF141B877131B82622C76",
+      "id": "http/releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_darwin_arm64.zip",
+      "checksum": "1EC818694F4905A016F34DAF131EA6E8A058D1C8FB031ECA3B63A19D1F22D184",
       "algorithm": "sha256"
     },
     {
-      "id": "http/releases.hashicorp.com/terraform/1.14.6/terraform_1.14.6_linux_amd64.zip",
-      "checksum": "364C6EE08B0CB8FCBB28A115AACB2AA48E88ABC56C149170BD65C2F75D98EA8D",
+      "id": "http/releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_linux_amd64.zip",
+      "checksum": "C020DA3E2B9E6AB1484119034BFE4233AA2B1669FC10E2455EDDED020CCD0510",
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.481.0/registry.yaml",
-      "checksum": "CCF044AB4449B5DA99D075098711879C23FC712C74263357AD25D25CF80A11EF71D2BA9559F8783B182E7F217E351201555032588F04E8F35309E20B677695EF",
-      "algorithm": "sha512"
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.611.0/registry.yaml",
+      "checksum": "2E53C9F8E3B156E9EF20F8AA021CA19E7133E739F6907E919C0BE7CC3A8BDE0F",
+      "algorithm": "sha256"
     }
   ]
 }
